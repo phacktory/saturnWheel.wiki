@@ -99,6 +99,4 @@ Let us view the final results. Start paraFoam, the tool that allows you to visua
 
 ```Unix Assembly
 user@device:/<path-to-repository>/01-Sim/default/$ parafoam
-
-
 ```

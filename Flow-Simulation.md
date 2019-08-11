@@ -84,7 +84,9 @@ Run foamMonitor.
 user@device:/<path-to-repository>/01-Sim/default/$ foamMonitor -l postProcessing/residuals/0/residuals.dat
 ```
 
-This will launch a window that will plot the residuals vs time on a logarithmic graph (hence the `-l` option). We will wait until all the residuals either decrease pass the threshold set in the file `/<path-to-repository>/01-Sim/default/system/controlDict`, or until the residuals remain constant-ish (ie. horizontal line).
+This will launch a window that will plot the residuals vs time on a logarithmic graph (hence the `-l` option). We will wait until all the residuals either decrease pass the threshold set in the file `/<path-to-repository>/01-Sim/default/system/controlDict`, or until the residuals remain constant-ish (ie. horizontal line) like the graph below.
+
+![Residuals vs Time Graph](https://github.com/phacktory/saturnWheel/blob/master/01-Sim/default/log_photo.jpg)
 
 To stop the simulation, exit the foamMonitor windows and stop executing the foreground program by pressing `Ctrl+C` in the command line. Bring the simpleFoam job to the foreground by running:
 
